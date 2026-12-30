@@ -1,0 +1,10 @@
+{
+  "name": "vehicle-link",
+  "private": true,
+  "dependencies": {
+    "@grpc/grpc-js": "^1.14.0",
+    "@hiero-ledger/sdk": "^2",
+    "@hyperledger/fabric-gateway": "^1.10.0",
+    "dotenv": "^17.0.0"
+  }
+}
